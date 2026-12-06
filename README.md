@@ -43,3 +43,4 @@ On Windows:
 Each of the folders has been named for the lesson. So some of the folder names are verrrry long! To make navigating the folders in the command line easier be sure to use the tab key. Start with `cd` and a space. Then type the first few letters of the lessons folder's name and hit the tab key. The remainder of the name should appear. If there's more than one option, continue to tab until the right folder appears.
 
 <br>
+# getting-started-python
