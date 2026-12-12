@@ -27,12 +27,30 @@ turtle.pendown()
 
 def star():
   # Star
-
+  steps = 0
+  while steps < 5:
+    turtle.pencolor("yellow")
+    turtle.forward(110)
+    turtle.left(216)
+    steps += 1
+    
 def square():
   # Square
+  steps = 0
+  while steps < 4:
+    turtle.pencolor("red")
+    turtle.forward(100)
+    turtle.left(90)
+    steps += 1
 
 def hexagon():
   # Hexagon
+  steps = 0
+  while steps < 6:
+    turtle.pencolor("blue")
+    turtle.forward(100)
+    turtle.right(60)
+    steps += 1
 
 selection = input("1. Star\n2. Square\n3. Hexagon\nSelect a number: ")
 if selection == "1":
